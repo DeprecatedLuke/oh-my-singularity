@@ -1,3 +1,5 @@
+# You can find version two here: https://github.com/minidevhq/singularity
+
 # Oh My Singularity (OMS)
 
 A self-orchestrating multi-agent system that turns natural language requests into implemented code through an autonomous pipeline.
